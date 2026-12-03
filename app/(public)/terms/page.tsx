@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CONTACT_EMAIL, LEGAL_LAST_UPDATED, SITE_LAUNCH_DATE } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
@@ -10,13 +11,13 @@ export default function TermsPage() {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <header className="mb-12 border-b border-neutral-100 pb-8">
         <span className="text-xs uppercase font-mono tracking-widest text-neutral-400">
-          Legal & Compliance
+          Legal &amp; Compliance
         </span>
         <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-neutral-950 mt-2 mb-4">
           Terms of Service
         </h1>
         <p className="text-sm font-mono text-neutral-500">
-          Last updated: November 16, 2026
+          Effective Date: {SITE_LAUNCH_DATE} • Last updated: {LEGAL_LAST_UPDATED}
         </p>
       </header>
 
@@ -94,8 +95,8 @@ export default function TermsPage() {
           <h2 className="text-xl font-bold text-neutral-900 mb-3">8. Contact</h2>
           <p>
             Questions about these Terms? Email{" "}
-            <a href="mailto:help@zunoclothing.com" className="underline text-black font-semibold">
-              help@zunoclothing.com
+            <a href={`mailto:${CONTACT_EMAIL}`} className="underline text-black font-semibold">
+              {CONTACT_EMAIL}
             </a>
             .
           </p>

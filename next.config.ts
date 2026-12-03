@@ -11,7 +11,6 @@ const nextConfig: NextConfig = {
         destination: "https://zunoclothing.com/:path*",
         permanent: true,
       },
-      { source: "/disclaimer", destination: "/about", permanent: true },
       {
         source: "/blog/:slug",
         destination: "/guide/:slug",

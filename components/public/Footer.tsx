@@ -38,7 +38,7 @@ export default function Footer({
           {/* Legal / AdSense Mandatory Links Col */}
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-300 mb-4 font-mono">
-              Legal & Compliance
+              Legal &amp; Compliance
             </h4>
             <ul className="space-y-2.5 text-xs text-neutral-400">
               <li>
@@ -57,13 +57,18 @@ export default function Footer({
                 </Link>
               </li>
               <li>
+                <Link href="/disclaimer" className="hover:text-white transition-colors">
+                  Affiliate &amp; Ad Disclaimer
+                </Link>
+              </li>
+              <li>
                 <Link href="/about" className="hover:text-white transition-colors">
-                  About Editorial
+                  About
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-white transition-colors">
-                  Contact Us
+                  Contact
                 </Link>
               </li>
             </ul>
@@ -77,4 +82,3 @@ export default function Footer({
     </footer>
   );
 }
-

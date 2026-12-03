@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
-import { SITE_URL } from "@/lib/utils";
+import { LEGAL_LAST_UPDATED_ISO, SITE_URL } from "@/lib/utils";
 import { REDIRECTED_SLUGS } from "@/lib/redirects";
 
 // Built per request so new posts appear without a redeploy.
@@ -8,48 +8,55 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = SITE_URL;
+  const staticLastMod = new Date(LEGAL_LAST_UPDATED_ISO);
 
   // Static routes
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${siteUrl}`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "daily",
       priority: 1.0,
     },
     {
       url: `${siteUrl}/about`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${siteUrl}/contact`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${siteUrl}/privacy-policy`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${siteUrl}/cookies`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${siteUrl}/terms`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
+      url: `${siteUrl}/disclaimer`,
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${siteUrl}/author/marceline-avila`,
-      lastModified: new Date(),
+      lastModified: staticLastMod,
       changeFrequency: "monthly",
       priority: 0.5,
     },

@@ -54,6 +54,13 @@ export const SITE_URL = resolveSiteUrl(process.env.NEXT_PUBLIC_SITE_URL);
 export const ADSENSE_PUB_ID =
   process.env.NEXT_PUBLIC_ADSENSE_ID?.trim() || "ca-pub-5238937416358061";
 
+export const SITE_LAUNCH_DATE = "January 28, 2026";
+export const SITE_LAUNCH_ISO = "2026-01-28T00:00:00.000Z";
+export const LEGAL_LAST_UPDATED = "December 3, 2026";
+export const LEGAL_LAST_UPDATED_ISO = "2026-12-03T00:00:00.000Z";
+export const CONTACT_EMAIL = "help@zunoclothing.com";
+export const PRIVACY_EMAIL = "privacy@zunoclothing.com";
+
 export interface PostSummary {
   id: string;
   title: string;
