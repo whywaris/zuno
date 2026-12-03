@@ -43,25 +43,27 @@ export default function ConsentBanner() {
   const [advertising, setAdvertising] = useState(false);
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const debugMode = params.get("cmp_debug") === "1";
+    const timer = window.setTimeout(() => {
+      const params = new URLSearchParams(window.location.search);
+      const debugMode = params.get("cmp_debug") === "1";
 
-    try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as ConsentState;
-        setAnalytics(Boolean(parsed.analytics));
-        setAdvertising(Boolean(parsed.advertising));
-        pushConsentUpdate(Boolean(parsed.analytics), Boolean(parsed.advertising));
-        if (debugMode) {
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as ConsentState;
+          setAnalytics(Boolean(parsed.analytics));
+          setAdvertising(Boolean(parsed.advertising));
+          pushConsentUpdate(Boolean(parsed.analytics), Boolean(parsed.advertising));
+          if (debugMode) {
+            setVisible(true);
+          }
+        } else {
           setVisible(true);
         }
-      } else {
+      } catch {
         setVisible(true);
       }
-    } catch {
-      setVisible(true);
-    }
+    }, 0);
 
     const openHandler = () => {
       // If Google Funding Choices TCF CMP is active, trigger it; otherwise open our preferences panel.
@@ -78,7 +80,10 @@ export default function ConsentBanner() {
     };
 
     window.addEventListener("zuno:open-consent", openHandler);
-    return () => window.removeEventListener("zuno:open-consent", openHandler);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("zuno:open-consent", openHandler);
+    };
   }, []);
 
   const saveChoice = (allowAnalytics: boolean, allowAdvertising: boolean) => {

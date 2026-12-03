@@ -1,4 +1,4 @@
-import { AUTHOR_PROFILE, POST_AUTHOR, SITE_URL } from "@/lib/utils";
+import { AUTHOR_PROFILE, CONTACT_EMAIL, POST_AUTHOR, SITE_URL } from "@/lib/utils";
 
 interface ArticleJsonLdProps {
   title: string;
@@ -54,33 +54,6 @@ export function ArticleJsonLd({
   );
 }
 
-export function OrganizationJsonLd() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Zuno Clothing",
-    url: SITE_URL,
-    logo: {
-      "@type": "ImageObject",
-      url: `${SITE_URL}/logo.png`,
-      width: 512,
-      height: 512,
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      email: "help@zunoclothing.com",
-      contactType: "editorial support",
-    },
-  };
-
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
-}
-
 interface BreadcrumbItem {
   name: string;
   url: string;
@@ -120,7 +93,7 @@ export function OrganizationJsonLd() {
     },
     contactPoint: {
       "@type": "ContactPoint",
-      email: "help@zunoclothing.com",
+      email: CONTACT_EMAIL,
       contactType: "editorial support",
     },
   };
@@ -132,4 +105,3 @@ export function OrganizationJsonLd() {
     />
   );
 }
-
