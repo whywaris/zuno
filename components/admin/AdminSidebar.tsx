@@ -7,6 +7,7 @@ import {
   FileText,
   FolderTree,
   PlusCircle,
+  Mail,
   ExternalLink,
   LogOut,
   X,
@@ -57,6 +58,12 @@ export default function AdminSidebar({
       name: "Categories",
       href: "/admin/categories",
       icon: FolderTree,
+      exact: true,
+    },
+    {
+      name: "Messages",
+      href: "/admin/messages",
+      icon: Mail,
       exact: true,
     },
   ];
