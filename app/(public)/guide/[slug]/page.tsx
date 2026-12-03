@@ -86,12 +86,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     notFound();
   }
 
-  // Update view count asynchronously
+  // Increment views with raw SQL so Prisma's @updatedAt never stamps modified_time on page reads.
   try {
-    await prisma.post.update({
-      where: { id: post.id },
-      data: { views: { increment: 1 } },
-    });
+    await prisma.$executeRaw`UPDATE "Post" SET "views" = "views" + 1 WHERE "id" = ${post.id}`;
   } catch {
     // Ignore error in view counting
   }
@@ -177,9 +174,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </Link>
             </span>
             <span>•</span>
-            <time dateTime={post.createdAt.toISOString()}>
-              {formatDate(post.createdAt)}
-            </time>
+            <span>
+              Published:{" "}
+              <time dateTime={post.createdAt.toISOString()}>
+                {formatDate(post.createdAt)}
+              </time>
+            </span>
+            <span>•</span>
+            <span>
+              Last updated:{" "}
+              <time dateTime={post.updatedAt.toISOString()}>
+                {formatDate(post.updatedAt)}
+              </time>
+            </span>
             <span>•</span>
             <span>{post.readingTime}</span>
             {post.views + 1 >= PUBLIC_VIEWS_MIN && (
