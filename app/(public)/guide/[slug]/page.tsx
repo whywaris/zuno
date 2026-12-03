@@ -13,6 +13,7 @@ const REVIEW_CATEGORIES = new Set(["store-reviews", "best-anime-stores"]);
 import ShareButtons from "@/components/public/ShareButtons";
 import AuthorBio from "@/components/public/AuthorBio";
 import PostCard from "@/components/public/PostCard";
+import HomeSidebar from "@/components/public/HomeSidebar";
 import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/public/JsonLd";
 import { ChevronRight } from "lucide-react";
 
@@ -95,17 +96,45 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     // Ignore error in view counting
   }
 
-  // Fetch 3 related posts from same category
-  const relatedPosts = await prisma.post.findMany({
-    where: {
-      categoryId: post.categoryId,
-      status: "PUBLISHED",
-      NOT: { id: post.id },
-    },
-    include: { category: true },
-    take: 3,
-    orderBy: { createdAt: "desc" },
-  });
+  // Fetch related posts, most-read sidebar posts, and category counts in parallel
+  const [relatedPosts, mostRead, categories] = await Promise.all([
+    prisma.post.findMany({
+      where: {
+        categoryId: post.categoryId,
+        status: "PUBLISHED",
+        NOT: { id: post.id },
+      },
+      include: { category: true },
+      take: 3,
+      orderBy: { createdAt: "desc" },
+    }),
+    prisma.post.findMany({
+      where: {
+        status: "PUBLISHED",
+        NOT: { id: post.id },
+      },
+      select: {
+        id: true,
+        title: true,
+        slug: true,
+        excerpt: true,
+        featuredImage: true,
+        featuredImageAlt: true,
+        readingTime: true,
+        views: true,
+        createdAt: true,
+        category: { select: { name: true, slug: true } },
+      },
+      orderBy: [{ views: "desc" }, { createdAt: "desc" }, { id: "desc" }],
+      take: 4,
+    }),
+    prisma.category.findMany({
+      include: {
+        _count: { select: { posts: { where: { status: "PUBLISHED" } } } },
+      },
+      orderBy: { name: "asc" },
+    }),
+  ]);
 
   const siteUrl = SITE_URL;
   const postUrl = `${siteUrl}/guide/${post.slug}`;
@@ -130,7 +159,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       />
       <BreadcrumbJsonLd items={breadcrumbs} />
 
-      <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,17fr)_minmax(300px,8fr)] gap-12 items-start">
+          <article className="min-w-0">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"
@@ -269,7 +300,16 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
           </section>
         )}
-      </article>
+          </article>
+
+          <div className="lg:sticky lg:top-28">
+            <HomeSidebar
+              mostRead={mostRead}
+              categories={categories.filter((c) => c._count.posts > 0)}
+            />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
