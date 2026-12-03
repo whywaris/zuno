@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PrivacySettingsButton from "@/components/public/PrivacySettingsButton";
 
 export default function Footer({
   categories,
@@ -70,6 +71,9 @@ export default function Footer({
                 <Link href="/contact" className="hover:text-white transition-colors">
                   Contact
                 </Link>
+              </li>
+              <li>
+                <PrivacySettingsButton />
               </li>
             </ul>
           </div>

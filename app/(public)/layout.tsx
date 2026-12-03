@@ -1,6 +1,7 @@
 import Script from "next/script";
 import Navbar from "@/components/public/Navbar";
 import Footer from "@/components/public/Footer";
+import ConsentBanner from "@/components/public/ConsentBanner";
 import { getCategoriesWithPosts } from "@/lib/categories";
 
 // Static pages pick up newly filled categories in the menu.
@@ -25,6 +26,7 @@ gtag('js', new Date());`}
       <Navbar categories={categories} />
       <main className="flex-1">{children}</main>
       <Footer categories={categories} />
+      <ConsentBanner />
     </>
   );
 }
