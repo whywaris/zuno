@@ -210,8 +210,12 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {REVIEW_CATEGORIES.has(post.category.slug) && (
           <ReviewMethodBox
-            showDidNotBuy={!post.boughtForReview}
-            multipleStores={post.category.slug !== "store-reviews" || post.slug.includes("-vs-")}
+            articleHtml={post.content}
+            reviewedDate={post.pricesCheckedAt || formatDate(post.updatedAt)}
+            boughtForReview={post.boughtForReview}
+            multipleStores={
+              post.category.slug !== "store-reviews" || post.slug.includes("-vs-")
+            }
           />
         )}
 
