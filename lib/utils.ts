@@ -51,6 +51,9 @@ export function resolveSiteUrl(value: string | undefined): string {
 
 export const SITE_URL = resolveSiteUrl(process.env.NEXT_PUBLIC_SITE_URL);
 
+export const ADSENSE_PUB_ID =
+  process.env.NEXT_PUBLIC_ADSENSE_ID?.trim() || "ca-pub-5238937416358061";
+
 export interface PostSummary {
   id: string;
   title: string;
