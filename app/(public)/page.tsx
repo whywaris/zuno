@@ -8,6 +8,7 @@ import HomeSidebar from "@/components/public/HomeSidebar";
 import Pagination from "@/components/public/Pagination";
 import PostListItem from "@/components/public/PostListItem";
 import RankedPostList from "@/components/public/RankedPostList";
+import { OrganizationJsonLd } from "@/components/public/JsonLd";
 
 interface PageProps {
   searchParams: Promise<{ search?: string | string[]; page?: string | string[] }>;
@@ -123,6 +124,7 @@ export default async function HomePage({ searchParams }: PageProps) {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+      <OrganizationJsonLd />
       {hero && (
         <div
           className={`mb-12 pb-12 border-b border-neutral-100 ${
