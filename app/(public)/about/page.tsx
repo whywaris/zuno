@@ -127,6 +127,39 @@ export default function AboutPage() {
         </section>
 
         <section>
+          <h2 className={H2}>Editorial Policy</h2>
+          <p className="mb-4">
+            Every guide and retailer breakdown on Zuno Clothing follows our published editorial standards:
+          </p>
+          <ul className="list-disc pl-5 space-y-2 mb-4">
+            <li>
+              <strong>How stores are selected:</strong> We cover anime apparel stores frequently searched or discussed by anime fans—ranging from officially licensed mall and studio retailers to independent anime-inspired streetwear brands.
+            </li>
+            <li>
+              <strong>Six-pillar scoring framework:</strong> Store ratings evaluate fabric and print specs, sizing chart transparency, licensing disclosure, shipping timelines, return/exchange terms, and third-party customer track record (see our{" "}
+              <Link href="/guide/best-anime-clothing-websites" className={LINK}>
+                Anime Clothing Websites Guide
+              </Link>{" "}
+              for the full scorecard).
+            </li>
+            <li>
+              <strong>Advertising &amp; affiliate disclosure:</strong> Site hosting is funded by Google AdSense. We do not accept payment for higher ratings, and we currently do not use affiliate links (details on our{" "}
+              <Link href="/disclaimer" className={LINK}>
+                Affiliate &amp; Ad Disclaimer
+              </Link>
+              ).
+            </li>
+            <li>
+              <strong>Corrections &amp; updates:</strong> Retailers change shipping thresholds, return windows, and prices. When a reader flags an outdated detail via our{" "}
+              <Link href="/contact" className={LINK}>
+                Contact page
+              </Link>
+              , we verify it against the store&apos;s official site and update both the article text and its &ldquo;Last updated&rdquo; timestamp.
+            </li>
+          </ul>
+        </section>
+
+        <section>
           <h2 className={H2}>Corrections and Feedback</h2>
           <p className="mb-4">
             If you spot a mistake, an outdated price or a policy that has changed, email us at{" "}

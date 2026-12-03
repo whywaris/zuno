@@ -32,10 +32,22 @@ export function formatDate(date: Date | string): string {
 export const POST_AUTHOR = "Marceline Avila";
 
 export const AUTHOR_PROFILE = {
-  role: "Fashion & Apparel Editor",
-  bio: "Writes about anime streetwear, anime clothing stores and fabric care for Zuno Clothing.",
+  role: "Editorial Byline",
+  isPenName: true,
+  penNameDisclosure:
+    "Marceline Avila is the editorial byline of the Zuno Clothing team.",
+  bio: "Writes about anime streetwear, anime clothing stores, and fabric care for Zuno Clothing.",
+  // TODO (Owner): Add any additional verified personal background details here if desired.
+  fullBio:
+    "Marceline Avila is the editorial byline of the Zuno Clothing team, covering anime streetwear, everyday anime apparel styling, store policy breakdowns, and garment care since Zuno Clothing launched on January 28, 2026. Our editorial work focuses on three practical questions for anime fans: how to tell officially licensed apparel from unofficial or bootleg listings, how store shipping, sizing charts, and return policies compare before you order, and how to wash and store screen-printed, DTG, and embroidered pieces so prints stay sharp. Every store breakdown documents the exact public policies, sizing details, and customer feedback platforms checked at the time of review, and we clearly distinguish policy research from hands-on garment inspections.",
+  focusAreas: [
+    "Anime Streetwear & Everyday Outfits",
+    "Retailer Shipping, Returns & Licensing Research",
+    "Garment & Print Care (Cotton, Fleece, Compression)",
+    "Anime Gym Wear & Sizing Guides",
+  ],
   photo: "/uploads/marceline-avila.webp",
-  profileUrl: "https://www.linkedin.com/in/%C3%A1vila-silva-marcelino/",
+  profileUrl: "",
   path: "/author/marceline-avila",
 };
 

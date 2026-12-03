@@ -23,27 +23,29 @@ export default function AuthorBio({
         )}
       </div>
       <div>
-        <div className="flex items-center gap-2 mb-1">
+        <div className="flex flex-wrap items-center gap-2 mb-1">
           <h3 className="font-semibold text-neutral-900 text-base">
-            <Link href={AUTHOR_PROFILE.path} className="hover:underline">{name}</Link>
+            <Link href={AUTHOR_PROFILE.path} className="hover:underline">
+              {name}
+            </Link>
           </h3>
           <span className="text-xs bg-neutral-200 text-neutral-700 px-2 py-0.5 rounded font-mono">
             {role}
           </span>
         </div>
         <p className="text-sm text-neutral-600 leading-relaxed">{bio}</p>
-        {AUTHOR_PROFILE.profileUrl && (
-          <a
-            href={AUTHOR_PROFILE.profileUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block mt-2 text-xs font-semibold uppercase tracking-wider text-neutral-900 underline underline-offset-4"
-          >
-            LinkedIn profile
-          </a>
+        {AUTHOR_PROFILE.isPenName && (
+          <p className="text-xs text-neutral-500 mt-1.5 font-mono">
+            {AUTHOR_PROFILE.penNameDisclosure}
+          </p>
         )}
+        <Link
+          href={AUTHOR_PROFILE.path}
+          className="inline-block mt-2 text-xs font-semibold uppercase tracking-wider text-neutral-900 underline underline-offset-4"
+        >
+          View author page →
+        </Link>
       </div>
     </div>
   );
 }
-

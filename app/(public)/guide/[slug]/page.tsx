@@ -167,7 +167,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </h1>
 
           <div className="flex flex-wrap items-center gap-y-2 gap-x-4 text-xs sm:text-sm text-neutral-500 font-mono pb-6 border-b border-neutral-100">
-            <span>By {POST_AUTHOR}</span>
+            <span>
+              By{" "}
+              <Link
+                href="/author/marceline-avila"
+                className="text-neutral-900 underline underline-offset-4 hover:text-black"
+              >
+                {POST_AUTHOR}
+              </Link>
+            </span>
             <span>•</span>
             <time dateTime={post.createdAt.toISOString()}>
               {formatDate(post.createdAt)}
