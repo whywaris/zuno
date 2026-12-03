@@ -50,7 +50,7 @@ export default function ReviewMethodBox({
       : `${sources.slice(0, -1).join(", ")}, and ${sources[sources.length - 1]}`;
 
   return (
-    <aside className="mb-8 p-5 bg-neutral-50 border border-neutral-200 rounded-lg text-sm text-neutral-700 leading-relaxed">
+    <aside className="mb-8 p-5 bg-neutral-50 border border-neutral-200 rounded-lg text-sm text-neutral-700 leading-relaxed space-y-2">
       <p>
         <strong className="text-neutral-900">How we researched this:</strong>{" "}
         {boughtForReview
@@ -61,6 +61,12 @@ export default function ReviewMethodBox({
         <span className="font-mono text-xs text-neutral-500">
           Last reviewed: {reviewedDate}.
         </span>
+      </p>
+      <p className="text-xs text-neutral-600">
+        <strong className="text-neutral-800">Methodology:</strong> Policy, shipping, licensing, and buyer-complaint sections are compiled from public store documentation and cited review platforms.{" "}
+        {boughtForReview
+          ? "First-hand fit, fabric weight, and wash notes from our own order appear below."
+          : "No physical garment was ordered for this breakdown, so fabric and fit remarks reflect published product specifications and cited buyer reports rather than hands-on testing."}
       </p>
     </aside>
   );

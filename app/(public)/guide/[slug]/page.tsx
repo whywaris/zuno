@@ -6,6 +6,8 @@ import { prisma } from "@/lib/prisma";
 import { DEFAULT_POST_IMAGE } from "@/lib/images";
 import { formatDate, POST_AUTHOR, PUBLIC_VIEWS_MIN, SITE_URL } from "@/lib/utils";
 import ReviewMethodBox from "@/components/public/ReviewMethodBox";
+import FirstHandNotes from "@/components/public/FirstHandNotes";
+import { getFirstHandNotes } from "@/lib/first-hand-notes";
 
 const REVIEW_CATEGORIES = new Set(["store-reviews", "best-anime-stores"]);
 import ShareButtons from "@/components/public/ShareButtons";
@@ -225,6 +227,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             }
           />
         )}
+
+        <FirstHandNotes notes={getFirstHandNotes(post.slug)} />
 
         {/* Sticky / Inline Social Share */}
         <ShareButtons title={post.title} url={postUrl} />
