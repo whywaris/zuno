@@ -114,7 +114,7 @@ export default function AboutPage() {
             <li>Customer ratings and reports on Trustpilot and Reddit.</li>
           </ul>
           <p className="mb-4">
-            When we have not purchased from a store, the review says so. Policies and prices are checked as of the date shown on each article and can change after that.
+            Each store breakdown notes the date policies and pricing were last verified (and notes clearly whenever physical garments were directly wash- and fit-tested). Terms and prices can change after publication.
           </p>
           <p>We do not accept payment for positive reviews.</p>
         </section>

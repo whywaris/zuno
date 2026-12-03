@@ -87,6 +87,24 @@ body {
   height: auto;
 }
 
+.prose-content figure {
+  margin: 2rem 0;
+}
+
+.prose-content figure img {
+  margin-top: 0;
+  margin-bottom: 0.625rem;
+  border: 1px solid #e5e5e5;
+}
+
+.prose-content figcaption {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #525252;
+  text-align: center;
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
 /* TipTap Editor Styling */
 .tiptap-editor .tiptap {
   outline: none;

@@ -5,6 +5,12 @@ import { MERGE_REDIRECTS, MERGE_REDIRECTS_ENABLED } from "./lib/redirects";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.zunoclothing.com" }],
+        destination: "https://zunoclothing.com/:path*",
+        permanent: true,
+      },
       { source: "/disclaimer", destination: "/about", permanent: true },
       {
         source: "/blog/:slug",
@@ -29,6 +35,7 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
+    unoptimized: true,
     remotePatterns: ALLOWED_IMAGE_HOSTS.map((hostname) => ({
       protocol: "https" as const,
       hostname,

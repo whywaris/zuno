@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Zuno Clothing store evaluation scoring framework across six weighted categories">
+  <rect width="1200" height="460" fill="#fafafa" rx="12"/>
+  <rect x="24" y="24" width="1152" height="412" fill="#ffffff" stroke="#e5e5e5" stroke-width="2" rx="10"/>
+  <text x="60" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#111111">How Zuno Clothing Scores Anime Apparel Retailers</text>
+  <text x="60" y="104" font-family="monospace" font-size="14" fill="#737373">SIX-PILLAR EVALUATION MODEL USED ACROSS EVERY STORE BREAKDOWN</text>
+
+  <!-- 6 pillars in 2x3 grid -->
+  <rect x="60" y="138" width="340" height="122" fill="#111111" rx="8"/>
+  <text x="84" y="174" font-family="monospace" font-size="13" fill="#a3a3a3">01 · FABRIC &amp; PRINT</text>
+  <text x="84" y="204" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Material &amp; Ink Specs</text>
+  <text x="84" y="234" font-family="system-ui, sans-serif" font-size="13" fill="#d4d4d4">GSM weight, cotton vs blend, embroidery density</text>
+
+  <rect x="430" y="138" width="340" height="122" fill="#f5f5f5" stroke="#e5e5e5" rx="8"/>
+  <text x="454" y="174" font-family="monospace" font-size="13" fill="#737373">02 · FIT &amp; SIZING</text>
+  <text x="454" y="204" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111111">Chart Transparency</text>
+  <text x="454" y="234" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Actual cm/inch measurements vs generic labels</text>
+
+  <rect x="800" y="138" width="340" height="122" fill="#f5f5f5" stroke="#e5e5e5" rx="8"/>
+  <text x="824" y="174" font-family="monospace" font-size="13" fill="#737373">03 · LICENSING</text>
+  <text x="824" y="204" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111111">Official vs Inspired</text>
+  <text x="824" y="234" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Studio collaboration disclosure &amp; authenticity</text>
+
+  <rect x="60" y="280" width="340" height="122" fill="#f5f5f5" stroke="#e5e5e5" rx="8"/>
+  <text x="84" y="316" font-family="monospace" font-size="13" fill="#737373">04 · SHIPPING</text>
+  <text x="84" y="346" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111111">Dispatch &amp; Tracking</text>
+  <text x="84" y="376" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Processing delays vs stocked ready-to-ship</text>
+
+  <rect x="430" y="280" width="340" height="122" fill="#f5f5f5" stroke="#e5e5e5" rx="8"/>
+  <text x="454" y="316" font-family="monospace" font-size="13" fill="#737373">05 · RETURNS</text>
+  <text x="454" y="346" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111111">Refund vs Credit Rules</text>
+  <text x="454" y="376" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Return window, restocking fees, return postage</text>
+
+  <rect x="800" y="280" width="340" height="122" fill="#111111" rx="8"/>
+  <text x="824" y="316" font-family="monospace" font-size="13" fill="#a3a3a3">06 · BUYER TRUST</text>
+  <text x="824" y="346" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Third-Party Track Record</text>
+  <text x="824" y="376" font-family="system-ui, sans-serif" font-size="13" fill="#d4d4d4">Trustpilot, Reviews.io, BBB, Reddit reports</text>
+</svg>

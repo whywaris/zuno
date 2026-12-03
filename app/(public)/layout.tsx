@@ -21,6 +21,11 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`}
       </Script>
       <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-5TQPRZR2" />
+      <script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5238937416358061"
+        crossOrigin="anonymous"
+      />
 
       <Navbar categories={categories} />
       <main className="flex-1">{children}</main>
@@ -28,4 +33,3 @@ gtag('js', new Date());`}
     </>
   );
 }
-

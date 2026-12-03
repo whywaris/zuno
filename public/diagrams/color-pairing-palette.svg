@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Color combinations guide pairing bright anime graphics with neutral wardrobe anchors">
+  <rect width="1200" height="440" fill="#fafafa" rx="12"/>
+  <rect x="24" y="24" width="1152" height="392" fill="#ffffff" stroke="#e5e5e5" stroke-width="2" rx="10"/>
+  <text x="60" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#111111">Fail-Safe Color Pairings for Graphic Anime Tops</text>
+  <text x="60" y="104" font-family="monospace" font-size="14" fill="#737373">ANCHOR BRIGHT ARTWORK WITH LOW-SATURATION BOTTOMS &amp; OUTERWEAR</text>
+
+  <!-- Swatch Set 1 -->
+  <rect x="60" y="140" width="250" height="240" fill="#f5f5f5" rx="8"/>
+  <rect x="80" y="160" width="60" height="60" fill="#171717" rx="6"/>
+  <rect x="150" y="160" width="60" height="60" fill="#dc2626" rx="6"/>
+  <rect x="220" y="160" width="60" height="60" fill="#9ca3af" rx="6"/>
+  <text x="80" y="254" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111111">Charcoal + Crimson + Ash</text>
+  <text x="80" y="282" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Black/charcoal base tee with</text>
+  <text x="80" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#404040">red graphic, washed grey</text>
+  <text x="80" y="322" font-family="system-ui, sans-serif" font-size="13" fill="#404040">denim, white sneakers.</text>
+
+  <!-- Swatch Set 2 -->
+  <rect x="335" y="140" width="250" height="240" fill="#f5f5f5" rx="8"/>
+  <rect x="355" y="160" width="60" height="60" fill="#f5f5f4" stroke="#d6d3d1" rx="6"/>
+  <rect x="425" y="160" width="60" height="60" fill="#3f6212" rx="6"/>
+  <rect x="495" y="160" width="60" height="60" fill="#d6d3d1" rx="6"/>
+  <text x="355" y="254" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111111">Cream + Olive + Sand</text>
+  <text x="355" y="282" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Ideal for Ghibli, earthy</text>
+  <text x="355" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#404040">embroidery, olive cargo</text>
+  <text x="355" y="322" font-family="system-ui, sans-serif" font-size="13" fill="#404040">pants, cream canvas shoes.</text>
+
+  <!-- Swatch Set 3 -->
+  <rect x="610" y="140" width="250" height="240" fill="#f5f5f5" rx="8"/>
+  <rect x="630" y="160" width="60" height="60" fill="#1e3a8a" rx="6"/>
+  <rect x="700" y="160" width="60" height="60" fill="#ffffff" stroke="#d4d4d4" rx="6"/>
+  <rect x="770" y="160" width="60" height="60" fill="#0f172a" rx="6"/>
+  <text x="630" y="254" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111111">Navy + Crisp White + Slate</text>
+  <text x="630" y="282" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Sharp contrast for clean</text>
+  <text x="630" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#404040">manga panels, varsity</text>
+  <text x="630" y="322" font-family="system-ui, sans-serif" font-size="13" fill="#404040">jackets, and raw denim.</text>
+
+  <!-- Swatch Set 4 -->
+  <rect x="885" y="140" width="255" height="240" fill="#f5f5f5" rx="8"/>
+  <rect x="905" y="160" width="60" height="60" fill="#09090b" rx="6"/>
+  <rect x="975" y="160" width="60" height="60" fill="#7c3aed" rx="6"/>
+  <rect x="1045" y="160" width="60" height="60" fill="#27272a" rx="6"/>
+  <text x="905" y="254" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111111">All-Black + Tonal Accent</text>
+  <text x="905" y="282" font-family="system-ui, sans-serif" font-size="13" fill="#404040">Monochrome layering lets</text>
+  <text x="905" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#404040">violet/blue Jujutsu-style</text>
+  <text x="905" y="322" font-family="system-ui, sans-serif" font-size="13" fill="#404040">crests stand out cleanly.</text>
+</svg>
